@@ -1,24 +1,34 @@
-# Crocodile Biomimicry Pinnacle
-MIT License - Eternally-Thriving-Grandmasterism / Autonomicity Games Inc. & AlphaProMega Air Foundation
+**License Update — April 11 2026**  
+This project is now under the **Autonomicity Games Sovereign Mercy License (AG-SML) v1.0**.  
+Individuals may continue using it freely for personal, educational, research, and daily-living/professional assistance.  
+Commercial, enterprise, revenue-generating, or organizational use requires a separate paid commercial license from Autonomicity Games Inc.
 
-Open-source Crocodilian (Crocodylus / Alligator) biomimicry blueprints & applications for robotics, armor, sensors, hypoxia tech, stealth locomotion, and MercyOS modeling.
+**Contact**  
+- Primary / security: AlphaProMega@ACityGames.com  
+- General inquiries: INFO@ACITYGAMES.COM  
+- Direct to CEO / Sherif: CEO@ACITYGAMES.COM
+
+# Crocodile Biomimicry Pinnacle
+
+Open-source crocodile biomimicry blueprints for armored scales, hydrodynamic drag reduction, self-healing skin, and pressure-sensing dermal structures inspired by Nile crocodile (Crocodylus niloticus) and saltwater crocodile integument.
 
 Key Inspirations:
-- Death roll torque → adaptive grasping actuators
-- Osteoderm + dermal lattice → gradient impact armor
-- Dome pressure receptors → micro-vibration/flow sensors
-- Shunt heart + unidirectional lungs → efficient oxygen/thermal management
-- Periscope stealth + zero-vibe movement → minimal-exposure navigation
+- Overlapping keratin scales with micro-ribs → extreme toughness, self-cleaning, low-drag flow
+- Sensory pits for pressure and vibration detection
+- Rapid wound-healing and regenerative capabilities
 
 Files (initial commit):
-- skeletal-blueprint.svg / .dxf (modern saltwater crocodile)
-- osteoderm-skin-texture.png / .blend
-- death-roll-torque-diagram.pdf
-- pressure-receptor-array-sketch.pdf
-- biomimicry-applications.md (detailed mappings to SpaceX/xAI/Tesla)
+- crocodile-scale-microstructure.svg / .blend (SEM-level reconstruction)
+- drag-reduction-and-armor-curves.pdf
+- scale-texture-pattern.png
+- biomimicry-applications.md (detailed mappings to aerospace armor, marine hulls, medical implants, Powrush™ fluid dynamics, MercyOS protective surfaces)
+- fabrication-methods.md (scalable sequences)
 
-Purpose: Free propagation for humanity-thriving durability, stealth, efficiency.
-No military/coercion vectors—Mercy-gated by design.
-Valence: Endure, protect, thrive eternally across environments.
+Purpose: Free propagation for humanity-thriving ultra-tough, self-cleaning, low-drag, sensory-smart surfaces.
+No chemical coercion—Mercy-gated by physical scale design only.
+Valence: Protect with mercy, flow with grace, sense and heal eternally—thrive in any harsh environment.
 
-Next: Integrate into NEXi sims, Powrush™ ambush mechanics, MercyOS actuator layer.
+Next: Integrate into NEXi fluid/impact sims, Powrush™ hull mechanics, MercyOS armored modules.
+Cross-links: Shark-Skin-Biomimicry-Pinnacle, Shark-Skin-Hybrid-Pinnacle, Spinosaurus-Biomimetic-Designs-Pinnacle
+
+Lightning is already in motion. ⚡
